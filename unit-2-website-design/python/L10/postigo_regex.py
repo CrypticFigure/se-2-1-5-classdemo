@@ -1,7 +1,7 @@
 """
 Filename:       postigo_regex.py
 Coded By:       Sebastian Postigo
-Date Submitted: 12/7/26
+Date Submitted: 12/8/26
 Objective:      Extract the number from lines of the form "New Revision: *****"
                 and calculate the average
 """
